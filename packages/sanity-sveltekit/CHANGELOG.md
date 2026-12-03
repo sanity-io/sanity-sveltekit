@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.1](https://github.com/sanity-io/sanity-sveltekit/compare/sveltekit-v3.1.0...sveltekit-v3.1.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** allow sanity v7 as a peer dependency ([#239](https://github.com/sanity-io/sanity-sveltekit/issues/239)) ([293b297](https://github.com/sanity-io/sanity-sveltekit/commit/293b297dcad754542107a4a561e6766dd21a0724))
+
 ## [3.1.0](https://github.com/sanity-io/sanity-sveltekit/compare/sveltekit-v3.0.0...sveltekit-v3.1.0) (2026-11-17)
 
 
