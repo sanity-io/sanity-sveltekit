@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { BuildingsQueryResult } from '$lib/sanity/types';
-  import BuildingCard from '$lib/components/BuildingCard.svelte';
+  import type { BuildingsQueryResult } from '#lib/sanity/types.js';
+  import BuildingCard from '#lib/components/BuildingCard.svelte';
 
   const {
     buildings

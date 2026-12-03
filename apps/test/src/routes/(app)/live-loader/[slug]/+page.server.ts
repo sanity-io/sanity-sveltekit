@@ -1,5 +1,5 @@
 import { sanityFetch } from '@sanity/sveltekit/live';
-import { buildingQuery } from '$lib/sanity/queries';
+import { buildingQuery } from '#lib/sanity/queries.js';
 import type { PageServerLoad } from './$types';
 import { error } from '@sveltejs/kit';
 

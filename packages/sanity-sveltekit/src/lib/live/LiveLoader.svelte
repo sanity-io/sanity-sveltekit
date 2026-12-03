@@ -20,8 +20,8 @@
   import RefreshOnFocus from './RefreshOnFocus.svelte';
   import RefreshOnReconnect from './RefreshOnReconnect.svelte';
   import RefreshOnMount from './RefreshOnMount.svelte';
-  import { lastLiveEventCookieName } from '$lib/constants';
-  import { setLoader } from '$lib/context/loader';
+  import { lastLiveEventCookieName } from '#lib/constants.js';
+  import { setLoader } from '#lib/context/loader.js';
 
   const handleError = (error: unknown): void => {
     if (isCorsOriginError(error)) {

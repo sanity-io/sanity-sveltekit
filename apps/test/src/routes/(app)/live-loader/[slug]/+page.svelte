@@ -1,5 +1,5 @@
 <script lang="ts">
-  import BuildingPage from '$lib/components/BuildingPage.svelte';
+  import BuildingPage from '#lib/components/BuildingPage.svelte';
 
   import type { PageProps } from './$types';
 

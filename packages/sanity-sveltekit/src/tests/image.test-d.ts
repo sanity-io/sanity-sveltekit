@@ -5,7 +5,7 @@ import {
   type ImageProps,
   type InferImageValue,
   type InferStrictImageValue
-} from '$lib/image';
+} from '#lib/image/index.js';
 
 type QueryResult = {
   title: string | null;

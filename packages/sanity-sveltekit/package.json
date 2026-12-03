@@ -10,6 +10,10 @@
     "**/*.css"
   ],
   "type": "module",
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -80,7 +84,7 @@
   "devDependencies": {
     "@sveltejs/adapter-auto": "^7.0.1",
     "@sveltejs/kit": "^3.0.0",
-    "@sveltejs/package": "^2.5.7",
+    "@sveltejs/package": "^3.0.3",
     "@sveltejs/vite-plugin-svelte": "^7.2.0",
     "@vercel/stega": "^1.1.0",
     "publint": "^0.3.17",

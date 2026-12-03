@@ -2,10 +2,10 @@ import type { QueryParams } from '@sanity/client';
 import type { ServerLoadEvent } from '@sveltejs/kit';
 import type { Readable } from 'svelte/store';
 import { describe, expectTypeOf, test } from 'vitest';
-import { defineQuery } from '$lib/groq';
-import { sanityFetch } from '$lib/live';
-import { loadQuery, useQuery } from '$lib/query';
-import type { LoadQuery, QueryResponseInitial, SanityLocals } from '$lib/types';
+import { defineQuery } from '#lib/groq/index.js';
+import { sanityFetch } from '#lib/live/index.js';
+import { loadQuery, useQuery } from '#lib/query/index.js';
+import type { LoadQuery, QueryResponseInitial, SanityLocals } from '#lib/types.js';
 
 type Building = { _id: string; name: string };
 type Registered = { _id: string; registered: true };

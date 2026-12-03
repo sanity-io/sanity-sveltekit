@@ -9,8 +9,11 @@ import prettier from 'eslint-config-prettier';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-import pkgSvelteConfig from './packages/sanity-sveltekit/svelte.config.js';
-import appSvelteConfig from './apps/test/svelte.config.js';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
+
+const svelteConfig = {
+  preprocess: vitePreprocess()
+};
 
 const gitignorePath = fileURLToPath(new URL('./.gitignore', import.meta.url));
 const tsconfigRootDir = path.dirname(fileURLToPath(import.meta.url));
@@ -56,7 +59,7 @@ export default defineConfig(
     languageOptions: {
       parserOptions: {
         parser: tseslint.parser,
-        svelteConfig: pkgSvelteConfig
+        svelteConfig
       }
     }
   },
@@ -65,7 +68,7 @@ export default defineConfig(
     languageOptions: {
       parserOptions: {
         parser: tseslint.parser,
-        svelteConfig: appSvelteConfig
+        svelteConfig
       }
     }
   },

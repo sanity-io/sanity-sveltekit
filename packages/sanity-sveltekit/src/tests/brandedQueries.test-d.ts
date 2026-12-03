@@ -1,9 +1,9 @@
 import type { ServerLoadEvent } from '@sveltejs/kit';
 import type { Readable } from 'svelte/store';
 import { describe, expectTypeOf, test } from 'vitest';
-import { sanityFetch } from '$lib/live';
-import { loadQuery, useQuery } from '$lib/query';
-import type { SanityLocals } from '$lib/types';
+import { sanityFetch } from '#lib/live/index.js';
+import { loadQuery, useQuery } from '#lib/query/index.js';
+import type { SanityLocals } from '#lib/types.js';
 
 type Post = { _id: string; title: string | null };
 type PostParams = { slug: string };

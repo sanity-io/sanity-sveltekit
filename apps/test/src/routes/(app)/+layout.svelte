@@ -2,7 +2,7 @@
   import { PreviewMode } from '@sanity/sveltekit/preview';
   import { VisualEditing } from '@sanity/sveltekit/visual-editing';
   import type { LayoutProps } from './$types';
-  import Header from '$lib/components/Header.svelte';
+  import Header from '#lib/components/Header.svelte';
 
   const { children, data }: LayoutProps = $props();
   const { previewEnabled } = data;

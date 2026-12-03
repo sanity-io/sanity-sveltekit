@@ -2,7 +2,7 @@
   import type { SanityClient } from '@sanity/client';
   import { useLiveMode } from './store/createQueryStore';
   import { type Snippet } from 'svelte';
-  import { setLoader, type LoaderType } from '$lib/context/loader';
+  import { setLoader, type LoaderType } from '#lib/context/loader.js';
 
   const {
     children,

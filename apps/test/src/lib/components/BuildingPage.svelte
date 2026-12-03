@@ -1,6 +1,6 @@
 <script lang="ts">
   import { Image, isImageWithAsset } from '@sanity/sveltekit/image';
-  import type { BuildingQueryResult } from '$lib/sanity/types';
+  import type { BuildingQueryResult } from '#lib/sanity/types.js';
 
   const {
     building
