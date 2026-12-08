@@ -93,7 +93,7 @@
   },
   "peerDependencies": {
     "@sveltejs/kit": "^2.16.1",
-    "sanity": "^6.0.0 || ^7.0.0-0",
+    "sanity": "^6.0.0 || ^7.0.0",
     "svelte": "^5.0.0"
   },
   "peerDependenciesMeta": {
