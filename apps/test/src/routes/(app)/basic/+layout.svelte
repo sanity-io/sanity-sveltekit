@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Features from '$lib/components/Features.svelte';
+  import Features from '#lib/components/Features.svelte';
   const { children } = $props();
 </script>
 

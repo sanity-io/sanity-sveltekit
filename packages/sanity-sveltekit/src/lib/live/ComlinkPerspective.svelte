@@ -1,6 +1,6 @@
 <script lang="ts">
   import { invalidateAll } from '$app/navigation';
-  import { perspectiveCookieEndpoint } from '$lib/constants';
+  import { perspectiveCookieEndpoint } from '../constants';
   import { createNode, createNodeMachine } from '@sanity/comlink';
   import {
     createCompatibilityActors,
